@@ -6,9 +6,10 @@ I’m a computer science student working with Python, Java, and JavaScript. I’
 
 | Project | What to look at |
 | --- | --- |
-| [Rental listing search](https://github.com/maheshreddy636/real-estate-rag-search) | A browser demo and Python CLI that rank six fictional listings, filter by monthly rent, and quote the sentence behind each match. |
-| [Interior studio HTTP server](https://github.com/maheshreddy636/Developing_Server-Side_Application_Using_Node.js) | A Node.js server written with the standard library. The page shows its own request details, and integration tests check routing, content types, and HTTP methods. |
-| [Email classification experiment](https://github.com/maheshreddy636/CYBER_SECURITY_MINIPROJECTS) | A scikit-learn pipeline that learns vocabulary from the training split. The eight-message dataset makes it easy to inspect each held-out prediction and see the limits of the result. |
+| [Rental listing search](https://github.com/maheshreddy636/real-estate-rag-search) | BM25 search with exact quotations and a budget filter. A [16-query evaluation](https://github.com/maheshreddy636/real-estate-rag-search/tree/main/evaluation) shows how requiring every word changes the results. |
+| [Interior studio HTTP server](https://github.com/maheshreddy636/Developing_Server-Side_Application_Using_Node.js) | A standard-library Node.js server that renders request details and revalidates assets with ETags. [Follow five captured HTTP exchanges](https://maheshreddy636.github.io/Developing_Server-Side_Application_Using_Node.js/). |
+| [Email classification experiment](https://github.com/maheshreddy636/CYBER_SECURITY_MINIPROJECTS) | A scikit-learn experiment comparing Naive Bayes with a majority baseline. [Inspect all eight held-out predictions](https://github.com/maheshreddy636/CYBER_SECURITY_MINIPROJECTS/blob/main/evaluation.md). |
+| [Two-pointer algorithms in Java](https://github.com/maheshreddy636/java-basic-programs) | Three linear-time array algorithms with independent reference implementations. The checks enumerate all 19,531 height arrays of length zero through six with values zero through four. |
 | [Java object-oriented laboratory](https://github.com/maheshreddy636/opps) | Eight compilable exercises covering interfaces, custom exceptions, threads, file I/O, and Swing. Each has a documented entry point. |
 
 ## Try one in a minute
