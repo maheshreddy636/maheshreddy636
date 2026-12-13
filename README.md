@@ -2,7 +2,7 @@
 
 I’m Chittimutti Uma Maheshwar Reddy, a Computer Science and Engineering student at Karunya specializing in Cyber Security, class of 2028. I work with Java, Python and JavaScript. I’m looking for software engineering and security internships.
 
-[Portfolio](https://maheshreddy636.github.io/) · [Résumé](https://maheshreddy636.github.io/Mahesh-Reddy-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/chittimutti-uma-maheshwar-reddy-8040313a1/)
+[Portfolio](https://maheshreddy636.github.io/) · [Résumé](https://maheshreddy636.github.io/Mahesh-Reddy-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/chittimutti-uma-maheshwar-reddy-8040313a1/) · [LeetCode](https://leetcode.com/u/UmaMaheshwarReddy_chittimutti/)
 
 ## What does a timestamp hide?
 
@@ -19,6 +19,10 @@ Across **69,561 readings in seven public logs**, keeping the last value per time
 [Browser and CLI source](https://github.com/maheshreddy636/signal-postmortem) · [Full audit](https://github.com/maheshreddy636/signal-postmortem/tree/main/research) · [Automated checks](https://github.com/maheshreddy636/signal-postmortem/actions)
 
 ## Algorithms in Java
+
+[**142 problems solved on LeetCode**](https://leetcode.com/u/UmaMaheshwarReddy_chittimutti/) · 81 Easy · 48 Medium · 13 Hard, as of 13 December 2026.
+
+One example is Container With Most Water. Why can the shorter wall move inward? Any smaller width with the same short wall can only reduce the area or leave it unchanged. The [tests](https://github.com/maheshreddy636/java-basic-programs/blob/main/tests/TwoPointerChecks.java) compare the [Java implementation](https://github.com/maheshreddy636/java-basic-programs/blob/main/TwoPointerLab.java) with direct calculations on 19,531 arrays.
 
 How many distinct timestamps repeat **within a given range of rows**? [Repeat Queries](https://github.com/maheshreddy636/java-basic-programs#repeat-queries) tracks the second most recent occurrence of each key in a Fenwick tree. The test suite compares 1,203,123 small ranges with direct counts. A separate Python check covers 707 queries on the public logs.
 
