@@ -18,6 +18,18 @@ Across **69,561 readings in seven public logs**, keeping the last value per time
 
 [Browser and CLI source](https://github.com/maheshreddy636/signal-postmortem) · [Full audit](https://github.com/maheshreddy636/signal-postmortem/tree/main/research) · [Automated checks](https://github.com/maheshreddy636/signal-postmortem/actions)
 
+## Open-source pull requests
+
+These links show my proposed changes, test cases and the current review status. I used AI assistance to prepare the patches.
+
+| Project | What the change addresses |
+| --- | --- |
+| [PETL #934](https://github.com/petl-developers/petl/pull/934) | A conflict check drops the second 2 in a sequence of 1, 2, 2, 3. |
+| [D3 DSV #117](https://github.com/d3/d3-dsv/pull/117) | A CSV with only a header produces a blank JSON line that breaks the reverse conversion. |
+| [PrettyTable #593](https://github.com/prettytable/prettytable/pull/593) | A query with zero rows loses its column names when table borders are off. |
+| [simplejson #414](https://github.com/simplejson/simplejson/pull/414) | Runnable examples show how nested arrays reach decoder hooks. |
+| [Numenta NAB #415](https://github.com/numenta/NAB/pull/415) | Two datasets contain repeated timestamps that can hide distinct measurements. |
+
 ## Algorithms in Java
 
 [**142 problems solved on LeetCode**](https://leetcode.com/u/UmaMaheshwarReddy_chittimutti/) · 81 Easy · 48 Medium · 13 Hard, as of 13 December 2026.
