@@ -6,14 +6,14 @@ I’m Chittimutti Uma Maheshwar Reddy, a Computer Science and Engineering studen
 
 ## What does a timestamp hide?
 
-[**Signal Postmortem**](https://maheshreddy636.github.io/signal/) lets you compare a raw log with a common cleanup rule. If twelve readings have the same timestamp, which one survives?
+[**Signal Postmortem**](https://signal-postmortem.flowingaudio64.chatgpt.site/) shows which source lines survive four timestamp cleanup rules. In a 44-row server log, six readings reach 47. Keeping the first leaves three of them. Keeping the last leaves four.
 
 Across **69,561 readings in seven public logs**, keeping the last value per timestamp would discard 23 rows. Every discarded value differs from its replacement.
 
 | Inspect the evidence | What to look for |
 | --- | --- |
-| [Server latency](https://maheshreddy636.github.io/signal/#server) | Twelve different readings have the same time. Keep only the last and the highest value survives. |
-| [Machine temperature](https://maheshreddy636.github.io/signal/#machine) | The clock jumps back 55 minutes. Sorting hides the jump. |
+| [Server latency](https://signal-postmortem.flowingaudio64.chatgpt.site/#server) | Twelve different readings have the same time. Keep only the last and the highest value survives. |
+| [Machine temperature](https://signal-postmortem.flowingaudio64.chatgpt.site/#machine) | The clock jumps back 55 minutes. Sorting hides the jump. |
 | [Open-source contribution to Numenta NAB](https://github.com/numenta/NAB/issues/376#issuecomment-7671837313) | My follow-up documents the second affected file with a Python reproduction. |
 
 [Browser and CLI source](https://github.com/maheshreddy636/signal-postmortem) · [Full audit](https://github.com/maheshreddy636/signal-postmortem/tree/main/research) · [Automated checks](https://github.com/maheshreddy636/signal-postmortem/actions)
