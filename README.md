@@ -1,8 +1,28 @@
 [![Mahesh Reddy · Software, cybersecurity and machine learning](https://raw.githubusercontent.com/maheshreddy636/maheshreddy636/main/profile.jpg)](https://maheshreddy636.github.io/)
 
-I’m Chittimutti Uma Maheshwar Reddy, a computer science student at Karunya specializing in Cyber Security. I expect to graduate in 2028 and I’m looking for a software, security or machine learning internship.
+I’m Chittimutti Uma Maheshwar Reddy, a Computer Science and Engineering student at Karunya specializing in Cyber Security, class of 2028. I work with Java, Python and JavaScript. I’m looking for software engineering and security internships.
 
 [Portfolio](https://maheshreddy636.github.io/) · [Résumé](https://maheshreddy636.github.io/Mahesh-Reddy-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/chittimutti-uma-maheshwar-reddy-8040313a1/)
+
+## What does a timestamp hide?
+
+[**Signal Postmortem**](https://maheshreddy636.github.io/signal/) lets you compare a raw log with a common cleanup rule. If twelve readings have the same timestamp, which one survives?
+
+Across **69,561 readings in seven public logs**, keeping the last value per timestamp would discard 23 rows. Every discarded value differs from its replacement.
+
+| Inspect the evidence | What to look for |
+| --- | --- |
+| [Server latency](https://maheshreddy636.github.io/signal/#server) | Twelve different readings have the same time. Keep only the last and the highest value survives. |
+| [Machine temperature](https://maheshreddy636.github.io/signal/#machine) | The clock jumps back 55 minutes. Sorting hides the jump. |
+| [Open-source contribution to Numenta NAB](https://github.com/numenta/NAB/issues/376#issuecomment-7671837313) | My follow-up documents the second affected file with a Python reproduction. |
+
+[Browser and CLI source](https://github.com/maheshreddy636/signal-postmortem) · [Full audit](https://github.com/maheshreddy636/signal-postmortem/tree/main/research) · [Automated checks](https://github.com/maheshreddy636/signal-postmortem/actions)
+
+## Algorithms in Java
+
+How many distinct timestamps repeat **within a given range of rows**? [Repeat Queries](https://github.com/maheshreddy636/java-basic-programs#repeat-queries) tracks the second most recent occurrence of each key in a Fenwick tree. The test suite compares 1,203,123 small ranges with direct counts. A separate Python check covers 707 queries on the public logs.
+
+[Read the proof](https://github.com/maheshreddy636/java-basic-programs#why-a-fenwick-tree-works) · [Java implementation](https://github.com/maheshreddy636/java-basic-programs/blob/main/RepeatQueries.java) · [Test runs](https://github.com/maheshreddy636/java-basic-programs/actions)
 
 ## Where two spam filters disagree
 
@@ -22,5 +42,3 @@ I’m Chittimutti Uma Maheshwar Reddy, a computer science student at Karunya spe
 - **[Rental search](https://github.com/maheshreddy636/real-estate-rag-search)** · A BM25 search over six sample listings. Each result quotes a sentence. The [query evaluation](https://github.com/maheshreddy636/real-estate-rag-search/tree/main/evaluation) shows what stricter matching loses.
 - **[Two pointers in Java](https://github.com/maheshreddy636/java-basic-programs)** · Three linear scans checked against independent solutions on 19,531 small arrays. [Change the wall heights](https://maheshreddy636.github.io/#water) to see where rainwater collects.
 - **[HTTP server](https://github.com/maheshreddy636/Developing_Server-Side_Application_Using_Node.js)** · A Node.js server with conditional requests. [Five HTTP exchanges](https://maheshreddy636.github.io/Developing_Server-Side_Application_Using_Node.js/) show when a browser can reuse a file.
-- **[Email classification](https://github.com/maheshreddy636/CYBER_SECURITY_MINIPROJECTS/blob/main/evaluation.md)** · An eight-message example where a constant prediction beat a trained model.
-- **[Java exercises](https://github.com/maheshreddy636/opps)** · Interfaces, exceptions, threads, files and Swing.
